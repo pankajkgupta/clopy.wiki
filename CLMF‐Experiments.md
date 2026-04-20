@@ -1,6 +1,6 @@
 # CLMF Experiments
 
-Closed-loop movement feedback (CLMF) experiments use DeepLabCut pose estimation to provide real-time feedback and rewards based on limb movements.
+Closed-loop movement feedback (CLMF) experiments use DeepLabCut pose estimation to provide real-time feedback and rewards based on tracked limb movements.
 
 ## Overview
 
@@ -20,10 +20,10 @@ python behavior/cla_dlc_trials_speed.py
 
 ### Startup Process
 
-1. **Preview Window**: Verify camera feed, pose tracking, and ROI placement
-2. **Press Esc**: Start the experimental session
-3. **Enter Mouse ID**: When prompted
-4. **Press Esc during session**: Stop and save data
+1. **Enter Mouse ID**: When prompted
+2. **Preview Window**: Verify camera feed, pose tracking, and ROI placement
+3. **Press Esc**: Start the experimental session
+4. **Press Esc during session**: Stop and save data or wait for experiment to finish.
 
 ## Key Parameters (config.ini)
 
@@ -53,10 +53,10 @@ python behavior/cla_dlc_trials_speed.py
 ### Timing Parameters
 | Parameter | Description | Default |
 |-----------|-------------|---------|
-| `total_trials` | Number of trials per session | `10` |
+| `total_trials` | Number of trials per session | `60` |
 | `max_trial_dur` | Maximum trial duration (sec) | `30` |
 | `initial_rest_dur` | Initial rest period (sec) | `30` |
-| `success_rest_dur` | Rest after success (sec) | `10` |
+| `success_rest_dur` | Rest after success (sec) | `5` |
 | `fail_rest_dur` | Rest after failure (sec) | `10` |
 
 ### Audio & Reward
@@ -171,7 +171,6 @@ board.pinMode(ledLightTTL, "OUTPUT")
 Any body part in your trained model. Common choices:
 - `fl_l` / `fl_r` - Forearm left/right
 - `hl_l` / `hl_r` - Hindlimb left/right
-- `paw_l` / `paw_r` - Paw left/right
 
 ## Tips for Success
 
