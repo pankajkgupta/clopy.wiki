@@ -23,23 +23,23 @@ CLoPy implements two main paradigms:
 
 ```
 Camera → DFF Calculation → ROI Analysis → Threshold Comparison → Reward/Punish
-         ↓                                              ↓
-      Audio Feedback (tone frequency maps to signal intensity)
+                                                        ↓
+                                          Audio Feedback (tone frequency maps to signal intensity)
 ```
 
 ### CLMF Process Flow
 
 ```
 Camera → DeepLabCut Pose → Speed/Distance Calculation → Threshold → Reward/Punish
-         ↓                                              ↓
-      Audio Feedback (tone frequency maps to movement speed)
+                                                        ↓
+                                                      Audio Feedback (tone frequency maps to movement speed)
 ```
 
 ## Getting Started
 
 ### 1. Choose Your Experiment Type
 
-**For neural feedback (fiber photometry):**
+**For neural feedback (widefield calcium imaging):**
 - Single ROI: Use [brain/cla_reward_punish_1roi.py](https://github.com/pankajkgupta/clopy/blob/main/brain/cla_reward_punish_1roi.py)
 - Dual ROI: Use [brain/cla_reward_punish_2roi.py](https://github.com/pankajkgupta/clopy/blob/main/brain/cla_reward_punish_2roi.py)
 
@@ -71,14 +71,14 @@ You'll be prompted to enter a `mouse_id`. After this, a preview window will appe
 
 ## Hardware Requirements
 
-### CLNF (Raspberry Pi 4B+)
+### CLNF (Raspberry Pi 4B+ or recent)
 - Raspberry Pi 4B+
 - Raspberry Pi Camera (v1 or v2)
 - MPR121 touch sensor (for lick detection)
 - LEDs for reward/fail indication
 - Audio output (speaker)
 
-### CLMF (Nvidia Jetson Orin)
+### CLMF (Nvidia Jetson Orin, or similar GPU-enabled device)
 - Nvidia Jetson Orin (or similar GPU-enabled device)
 - Sentech camera
 - DeepLabCut-trained model
