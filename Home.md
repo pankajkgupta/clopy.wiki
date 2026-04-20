@@ -4,8 +4,8 @@ Welcome to the CLoPy (Closed-loop feedback training system) wiki! This documenta
 
 ## Quick Links
 
-- [CLNF Experiments](CLNF-Experiments) - Closed-loop neural feedback using fiber photometry
-- [CLMF Experiments](CLMF-Experiments) - Closed-loop movement feedback using DeepLabCut
+- [CLNF Experiments](CLNF-Experiments) - Closed-loop neural feedback using widefield cortical imaging
+- [CLMF Experiments](CLMF-Experiments) - Closed-loop movement feedback using DeepLabCut tracking in real time
 - [Configuration Guide](Configuration) - All config.ini options explained
 - [Troubleshooting](Troubleshooting) - Common issues and solutions
 - [Data Analysis](Data-Analysis) - Analyzing experimental results
@@ -16,7 +16,7 @@ CLoPy implements two main paradigms:
 
 | Paradigm | Description | Hardware |
 |----------|-------------|----------|
-| **CLNF** | Closed-loop neural feedback - rewards based on fluorescence signals | Raspberry Pi 4B+ |
+| **CLNF** | Closed-loop neural feedback - rewards based on fluorescence signals | Raspberry Pi 4B+ (and newer) |
 | **CLMF** | Closed-loop movement feedback - rewards based on pose estimation | Nvidia Jetson Orin |
 
 ### CLNF Process Flow
