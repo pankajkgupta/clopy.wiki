@@ -23,15 +23,15 @@ CLoPy implements two main paradigms:
 
 ```
 Camera → DFF Calculation → ROI Analysis → Threshold Comparison → Reward/Punish
-                                                        ↓
+                                                ↓
                                           Audio Feedback (tone frequency maps to signal intensity)
 ```
 
 ### CLMF Process Flow
 
 ```
-Camera → DeepLabCut Pose → Speed/Distance Calculation → Threshold → Reward/Punish
-                                                        ↓
+Camera → DeepLabCut Pose → Speed/Distance Calculation → Threshold Comparison → Reward/Punish
+                                                            ↓
                                                       Audio Feedback (tone frequency maps to movement speed)
 ```
 
