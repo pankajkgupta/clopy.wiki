@@ -1,12 +1,12 @@
 # CLNF Experiments
 
-Closed-loop neural feedback (CLNF) experiments use fiber photometry signals to provide real-time feedback and rewards to mice.
+Closed-loop neural feedback (CLNF) experiments use widefield cortical calcium imaging signals to provide real-time feedback and rewards to mice.
 
 ## Overview
 
 CLNF monitors fluorescence signals from defined Regions of Interest (ROIs) in the brain and delivers rewards when signal levels exceed a threshold. Audio feedback (tonal frequency) provides continuous information about signal intensity.
 
-## Two ROI Configurations
+## Two separate ROI Configurations
 
 ### Single ROI (`cla_reward_punish_1roi.py`)
 
@@ -17,7 +17,7 @@ CLNF monitors fluorescence signals from defined Regions of Interest (ROIs) in th
 ### Dual ROI (`cla_reward_punish_2roi.py`)
 
 - Monitors two brain regions simultaneously
-- Supports arithmetic operations: `ROI1+ROI2`, `ROI1-ROI2`, or `ROI1/ROI2`
+- Supports arithmetic operations: `ROI1+ROI2`, `ROI1-ROI2`, or `ROI1/ROI2` etc.
 - Enables comparison between brain regions (e.g., left vs right hemisphere)
 
 ## Running CLNF Experiments
@@ -37,14 +37,14 @@ python brain/cla_reward_punish_2roi.py
 1. **Enter Mouse ID**: Prompted at startup
 2. **Preview Window**: Verify camera feed, ROI placement, and settings
 3. **Press Esc**: Start the experimental session
-4. **Press Esc during session**: Stop and save data
+4. **Press Esc during session**: Stop and save data or let the experiment run its course before it stops.
 
 ## Key Parameters (config.ini)
 
 ### Camera Settings
 | Parameter | Description | Example |
 |-----------|-------------|---------|
-| `vid_source` | Camera module | `PiCameraStream` |
+| `vid_source` | Source of video stream | `PiCameraStream` |
 | `resolution` | Image resolution | `256, 256` |
 | `framerate` | Frames per second | `15` |
 | `iso` | Camera ISO | `800` |
@@ -54,10 +54,10 @@ python brain/cla_reward_punish_2roi.py
 | Parameter | Description | Example |
 |-----------|-------------|---------|
 | `ppmm` | Pixels per millimeter | `25.6` |
-| `bregma` | Bregma landmark position | `135, 128` |
-| `seeds_mm` | Seed locations (ML, AP) | `{"ALM": {"ML": 1.5, "AP": 2.5}, ...}` |
-| `roi` | ROI name (single) | `ALM_L` |
-| `roi_operation` | ROI math (dual) | `BC_L-BC_R` |
+| `bregma` | Bregma landmark position (in pixels) | `135, 128` |
+| `seeds_mm` | Seed locations (ML, AP) in mm, relative to bregma | `{"ALM": {"ML": 1.5, "AP": 2.5}, ...}` |
+| `roi` | ROI name (single ROI) | `ALM_L` |
+| `roi_operation` | ROI math (dual ROI) | `BC_L-BC_R` |
 | `roi_size` | ROI size in mm | `0.3, 0.3` |
 
 ### Timing Parameters
@@ -128,7 +128,7 @@ frame	time	ROIname_dff	freq	rew_threshold	reward	trial	audio	lick
 
 ### Required Components
 
-1. **Raspberry Pi 4B+** with Raspberry Pi Camera
+1. **Raspberry Pi 4B+** or newer with Raspberry Pi Camera
 2. **MPR121 Touch Sensor** - lick detection
 3. **LEDs**:
    - GPIO 17: Behavior indicator
