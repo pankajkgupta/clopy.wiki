@@ -4,7 +4,7 @@ This guide explains all configuration options in `config.ini` for CLoPy experime
 
 ## File Structure
 
-The `config.ini` file contains multiple sections for different experiment types:
+The `config.ini` file contains multiple sections for different experiment types. The first section [configsection] is a mandatory section and the field `config` specifies the name of section to use for current experiment:
 
 ```ini
 [configsection]
@@ -26,7 +26,7 @@ config = raspicambraintrials_1roi_delay
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `vid_source` | string | Camera module: `PiCameraStream` or `SentechCameraStream` |
+| `vid_source` | string | Source of video stream: `PiCameraStream` or `SentechCameraStream` or path to a video file |
 | `resolution` | string | Image size as `width, height` |
 | `framerate` | int | Frames per second |
 | `iso` | int | Camera ISO sensitivity |
@@ -48,7 +48,7 @@ config = raspicambraintrials_1roi_delay
 | Parameter | Type | Description |
 |-----------|------|-------------|
 | `ppmm` | float | Pixels per millimeter (critical for accurate ROI sizing) |
-| `bregma` | string | Bregma landmark as `row, col` |
+| `bregma` | string | Bregma landmark (in pixels) as `row, col` |
 
 ## CLNF-Specific Parameters
 

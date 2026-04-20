@@ -8,7 +8,6 @@ The `analysis/` folder contains:
 
 | Script | Purpose |
 |--------|---------|
-| `get_clmf_data.py` | Load and preprocess CLMF experimental data |
 | `plot_clmf.py` | Generate figures from CLMF sessions |
 | `plot_clnf.py` | Generate figures from CLNF sessions |
 
@@ -108,9 +107,6 @@ python analysis/get_clmf_data.py
 
 This script:
 - Reads all session directories
-- Parses VideoTimestamp.txt files
-- Extracts trial information
-- Saves to processed_data/*.csv
 
 ### Step 2: Generate Figures
 
