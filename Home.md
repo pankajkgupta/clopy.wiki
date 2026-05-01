@@ -2,6 +2,8 @@
 
 Welcome to the CLoPy (Closed-loop feedback training system) wiki! This documentation covers setup, configuration, and usage for neurofeedback and specified movement feedback experiments in mice.
 
+For more documentation please see the Docs: https://clopy-docs.readthedocs.io/
+
 ## Quick Links
 
 - [CLNF Experiments](CLNF-Experiments) - Closed-loop neural feedback using widefield cortical imaging
